@@ -2,7 +2,7 @@ Generates SQL command for [SELECT] with [tsquery].
 
 ```javascript
 sql.selectTsquery(table, query, [tsvector], [options]);
-// name:  table name
+// table: table name
 // query: plain query words
 // tsvector: tsvector ("tsvector")
 // options:  options {columns, order, limit, normalization}
