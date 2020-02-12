@@ -5,7 +5,7 @@ sql.createIndex(name, table, expression, [options]);
 // name:  index name
 // table: table name
 // expression: index expression
-// options:    index expression
+// options:    options {method}
 // .method:    index method (null => btree)
 ```
 
