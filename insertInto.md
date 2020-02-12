@@ -3,7 +3,7 @@ Generates SQL command for [INSERT INTO].
 ```javascript
 sql.insertInto(table, values, [options]);
 sql.insertInto.stream(tab, stream, [options]);
-// table:  view name
+// table:  table name
 // values: row objects {column: value}
 // stream: readable stream with row objects {column: value}
 // options: options {pk}
