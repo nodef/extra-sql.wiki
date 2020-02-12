@@ -31,7 +31,7 @@ sql.setupTable('food', {code: 'TEXT', name: 'TEXT'},
 // CREATE INDEX IF NOT EXISTS food_code_idx ON "food" ("code");
 // CREATE INDEX IF NOT EXISTS food_name_idx ON "food" ("name");
  
-setupTable('food', {code: 'TEXT', name: 'TEXT'},
+sql.setupTable('food', {code: 'TEXT', name: 'TEXT'},
   [{code: 'F1', name: 'Mango'}, {code: 'F2', name: 'Lychee'}],
   {pk: 'code', index: true, tsvector: {code: 'A', name: 'B'}});
 // CREATE TABLE IF NOT EXISTS "food" ("code" TEXT, "name" TEXT, PRIMARY KEY("code"));
