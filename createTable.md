@@ -1,13 +1,15 @@
-Gets [Caverphone] phonetic of english text.
+Generates SQL command for CREATE TABLE.
 
 ```javascript
-english.caverphonePhonetic(txt, [ext]);
-// txt: english text
-// ext: extended Caverphone? (false)
+sql.createTable(nam, cols, [opt]);
+// nam:  table name
+// cols: columns {name: type}
+// opt:  options {pk}
+// .pk:  primary key (null => none)
 ```
 
 ```javascript
-const english = require('extra-english');
+const sql = require('extra-sql');
 
 english.caverphonePhonetic('Lee');
 // 'L11111'
